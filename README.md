@@ -2,6 +2,8 @@
 
 # 🧠 company-brain
 
+**Русский** · [English](README.en.md)
+
 **База знаний компании для людей и AI-агентов.**
 Один репозиторий — единственный источник правды о том, как устроена компания: роли, процессы, решения.
 
@@ -79,5 +81,7 @@ Morpheus отвечает команде из этой базы и ссылае�
 Автор — **Alexandra Smolik** · [github.com/AlexandraSmolik](https://github.com/AlexandraSmolik)
 
 Поставили базу у себя и хотите поделиться опытом или спросить — пишите.
+
+<sub>Идейно вдохновлено пространством инструментов [team-os](https://github.com/BayramAnnakov/team-os-toolkit).</sub>
 
 </div>
