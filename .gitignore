@@ -1,0 +1,8 @@
+# ОС
+.DS_Store
+Thumbs.db
+
+# Сырьё и приватное — в базу не коммитим (правило 3)
+evidence/
+*.local.md
+.env
