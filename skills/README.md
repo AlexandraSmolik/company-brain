@@ -17,6 +17,6 @@ skills/<процесс>/
 └── EVAL.md    чем проверить, что получилось
 ```
 
-Образец — [_skill-example/](_skill-example/). Вводный опрос компании — [company-intake/](company-intake/).
+Пустой образец — [_skill-example/](_skill-example/). Рабочий пример на реальном процессе — [onboarding/](onboarding/). Вводный опрос компании — [company-intake/](company-intake/).
 
 **Правило:** нет EVAL — скилл не считается готовым. EVAL ловит случай, когда по инструкции процесс на деле не выполняется.
